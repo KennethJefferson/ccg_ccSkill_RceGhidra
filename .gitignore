@@ -1,0 +1,57 @@
+# === Project-specific ===
+
+# Sample/test project binaries (large, not part of the skill)
+Geometry.Survivor/
+
+# Runtime artifacts created during analysis sessions
+__ccg.Files/
+__research/
+__docs/
+
+# Temp files
+NUL
+*.tmp
+temp_*.txt
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+.venv/
+venv/
+env/
+.env
+
+# === Java / Ghidra ===
+*.class
+*.jar
+*.rep
+*.gpr
+*.lock~
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# === Logs ===
+*.log
